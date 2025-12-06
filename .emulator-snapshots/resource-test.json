@@ -1,0 +1,105 @@
+{
+  "name": "resource-test",
+  "timestamp": "2025-12-06T18:32:13.383Z",
+  "state": {
+    "vmState": "running",
+    "allocatedResources": {
+      "cpuCores": 2,
+      "memoryMB": 2048,
+      "storageMB": 8192
+    },
+    "devices": [
+      {
+        "key": "cpu",
+        "device": {
+          "type": "cpu",
+          "name": "Virtual CPU",
+          "enabled": true,
+          "config": {
+            "cores": 2,
+            "hypervisor": "whpx"
+          }
+        }
+      },
+      {
+        "key": "memory",
+        "device": {
+          "type": "memory",
+          "name": "Virtual Memory",
+          "enabled": true,
+          "config": {
+            "sizeMB": 2048
+          }
+        }
+      },
+      {
+        "key": "storage",
+        "device": {
+          "type": "storage",
+          "name": "Virtual Storage",
+          "enabled": true,
+          "config": {
+            "sizeMB": 8192
+          }
+        }
+      },
+      {
+        "key": "gpu",
+        "device": {
+          "type": "gpu",
+          "name": "Virtual GPU",
+          "enabled": true,
+          "config": {
+            "mode": "auto"
+          }
+        }
+      },
+      {
+        "key": "network",
+        "device": {
+          "type": "network",
+          "name": "Virtual Network Adapter",
+          "enabled": true,
+          "config": {
+            "mode": "nat",
+            "dns": [
+              "8.8.8.8",
+              "8.8.4.4"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "config": {
+    "id": "test-vm-1",
+    "name": "Test VM",
+    "androidVersion": "13.0",
+    "apiLevel": 33,
+    "deviceProfile": {
+      "name": "Pixel 6",
+      "screenWidth": 1080,
+      "screenHeight": 2400,
+      "dpi": 420,
+      "isTV": false,
+      "hasPhysicalKeyboard": false
+    },
+    "hardware": {
+      "cpuCores": 2,
+      "memoryMB": 2048,
+      "storageMB": 8192,
+      "gpuEnabled": true,
+      "gpuMode": "auto"
+    },
+    "network": {
+      "enabled": true,
+      "mode": "nat",
+      "dns": [
+        "8.8.8.8",
+        "8.8.4.4"
+      ]
+    },
+    "createdAt": "2025-12-06T18:32:13.323Z",
+    "lastModified": "2025-12-06T18:32:13.323Z"
+  }
+}
